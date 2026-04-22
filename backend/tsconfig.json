@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    // 🔹 Basic Setup
+    "target": "ES2020",
+    "module": "CommonJS",
+
+    // 🔹 Folder Structure
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // 🔹 Node Support
+    "types": ["node"],
+    "lib": ["ES2020"],
+
+    // 🔥 IMPORTANT (fixes your error)
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // 🔹 Strict Mode
+    "strict": true,
+
+    // 🔹 Module Handling
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+
+    // 🔹 Output
+    "sourceMap": true,
+
+    // 🔹 Performance
+    "skipLibCheck": true
+  }
+}
